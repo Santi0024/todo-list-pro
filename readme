@@ -1,0 +1,26 @@
+Mi primera aplicacion con javascript,html,y css.
+
+
+esta nos permite escribir tareas y quedan guardadas de forma local en el navegador y permite marcarlas como completadas.
+
+## Caracteristicas 
+
+- Añadir y eliminar tareas
+- Marcar tareas como completadas (con checkbox)
+- Contador de tareas pendientes
+- Persistencia con `localStorage` (¡no se pierden al recargar!)
+- Diseño responsive y limpio
+
+
+## 🛠️ Tecnologías
+- HTML5
+- CSS3
+- JavaScript (ES6)
+- localStorage
+
+## 🚀 Cómo usarlo
+1. Abre `index.html` en tu navegador
+2. ¡Empieza a gestionar tus tareas!
+
+
+Hecho por [Santiago Useche](https://github.com/Santi0024) – Diciembre 2025
